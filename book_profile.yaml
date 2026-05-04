@@ -1,0 +1,13 @@
+book_id: java-temelleri
+title: "Java'nin Temelleri"
+subtitle: Sifirdan Java Programlama
+author: Ismail Kirbas
+language: tr-TR
+audience: Baslangic seviyesi programcilar
+level: beginner
+domain: programming
+primary_code_language: java
+export_targets:
+- docx
+- pdf
+- epub

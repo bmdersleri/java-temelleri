@@ -1,0 +1,19 @@
+# Java'nin Temelleri Kitap Projesi
+# Her kitap projesi ayri bir GitHub reposunda yonetilir
+
+# Python ve otomasyon
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+*.egg-info/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
